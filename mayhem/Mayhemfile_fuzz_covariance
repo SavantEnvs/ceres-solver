@@ -1,0 +1,6 @@
+project: savantenvs/ceres-solver
+target: fuzz_covariance
+cmds:
+  - cmd: /mayhem/fuzz_covariance
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,6 @@
+project: savantenvs/ceres-solver
+target: fuzz_gradient
+cmds:
+  - cmd: /mayhem/fuzz_gradient
+    libfuzzer: true
+    timeout: 10

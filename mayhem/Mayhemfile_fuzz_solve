@@ -1,0 +1,6 @@
+project: savantenvs/ceres-solver
+target: fuzz_solve
+cmds:
+  - cmd: /mayhem/fuzz_solve
+    libfuzzer: true
+    timeout: 10
